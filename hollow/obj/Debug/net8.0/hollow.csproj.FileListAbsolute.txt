@@ -1,0 +1,14 @@
+C:\Users\burra\source\repos\hollow\hollow\bin\Debug\net8.0\hollow.exe
+C:\Users\burra\source\repos\hollow\hollow\bin\Debug\net8.0\hollow.deps.json
+C:\Users\burra\source\repos\hollow\hollow\bin\Debug\net8.0\hollow.runtimeconfig.json
+C:\Users\burra\source\repos\hollow\hollow\bin\Debug\net8.0\hollow.dll
+C:\Users\burra\source\repos\hollow\hollow\bin\Debug\net8.0\hollow.pdb
+C:\Users\burra\source\repos\hollow\hollow\obj\Debug\net8.0\hollow.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\burra\source\repos\hollow\hollow\obj\Debug\net8.0\hollow.AssemblyInfoInputs.cache
+C:\Users\burra\source\repos\hollow\hollow\obj\Debug\net8.0\hollow.AssemblyInfo.cs
+C:\Users\burra\source\repos\hollow\hollow\obj\Debug\net8.0\hollow.csproj.CoreCompileInputs.cache
+C:\Users\burra\source\repos\hollow\hollow\obj\Debug\net8.0\hollow.dll
+C:\Users\burra\source\repos\hollow\hollow\obj\Debug\net8.0\refint\hollow.dll
+C:\Users\burra\source\repos\hollow\hollow\obj\Debug\net8.0\hollow.pdb
+C:\Users\burra\source\repos\hollow\hollow\obj\Debug\net8.0\hollow.genruntimeconfig.cache
+C:\Users\burra\source\repos\hollow\hollow\obj\Debug\net8.0\ref\hollow.dll

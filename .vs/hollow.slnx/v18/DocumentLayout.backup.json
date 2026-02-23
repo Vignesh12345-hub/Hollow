@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\burra\\source\\repos\\hollow\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5DE0850E-BCAC-5BDA-68F5-1AD68CAEB163}|hollow\\hollow.csproj|c:\\users\\burra\\source\\repos\\hollow\\hollow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DE0850E-BCAC-5BDA-68F5-1AD68CAEB163}|hollow\\hollow.csproj|solutionrelative:hollow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\burra\\source\\repos\\hollow\\hollow\\Program.cs",
+              "RelativeDocumentMoniker": "hollow\\Program.cs",
+              "ToolTip": "C:\\Users\\burra\\source\\repos\\hollow\\hollow\\Program.cs",
+              "RelativeToolTip": "hollow\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:29:39.286Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
